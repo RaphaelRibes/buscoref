@@ -1,10 +1,10 @@
 # BUSCO Analysis on Reference
 
-This project provides a reproducible pipeline for running BUSCO (Benchmarking Universal Single-Copy Orthologs) analysis on a reference genome using a SLURM cluster and the [pixi](https://prefix.dev/docs/pixi/) environment manager.
+This project provides a reproducible script for running BUSCO (Benchmarking Universal Single-Copy Orthologs) analysis on a reference genome using a SLURM cluster and the [pixi](https://prefix.dev/docs/pixi/) environment manager.
 
 ## Overview
 - **BUSCO** is used to assess genome assembly and annotation completeness.
-- The pipeline is configured for Medicago truncatula (A17v5) using the `fabales_odb10` lineage dataset.
+- The script is configured for Medicago truncatula (A17v5) using the `fabales_odb10` lineage dataset.
 - All dependencies are managed via `pixi` for reproducibility.
 
 ## Why did I make this?
